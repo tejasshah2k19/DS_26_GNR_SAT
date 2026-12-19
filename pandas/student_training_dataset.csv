@@ -1,0 +1,121 @@
+student_id,name,city,course,age,attendance_pct,marks,fees,status,enrollment_date
+1001,Student_001,Rajkot,Data Science,26.0,86.0,37.0,15000.0,Ongoing,2026-01-01
+1002,Student_002,Mumbai,Python,26.0,77.0,55.0,35000.0,Completed,2026-01-03
+1003,Student_003,Vadodara,AI,19.0,,63.0,25000.0,Ongoing,2026-01-05
+1004,Student_004,Mumbai,Java,24.0,79.0,36.0,15000.0,Ongoing,2026-01-07
+1005,Student_005,,Web Development,20.0,76.0,97.0,25000.0,Completed,2026-01-09
+1006,Student_006,Surat,Java,24.0,76.0,,30000.0,Completed,2026-01-11
+1007,Student_007,Vadodara,Java,26.0,96.0,58.0,20000.0,Ongoing,2026-01-13
+1008,Student_008,Vadodara,Python,21.0,150.0,65.0,30000.0,Completed,2026-01-15
+1009,Student_009,Vadodara,,18.0,69.0,50.0,30000.0,Completed,2026-01-17
+1010,Student_010,Mumbai,AI,19.0,97.0,65.0,,Ongoing,2026-01-19
+1011,Student_011,Rajkot,Java,,91.0,39.0,20000.0,Completed,2026-01-21
+1012,Student_012,Vadodara,Python,22.0,87.0,53.0,30000.0,Completed,2026-01-23
+1013,Student_013,Pune,AI,22.0,,93.0,30000.0,Completed,2026-01-25
+1014,Student_014,Mumbai,Data Science,24.0,98.0,78.0,20000.0,Ongoing,2026-01-27
+1015,Student_015,Surat,Java,26.0,98.0,65.0,20000.0,Completed,2026-01-29
+1016,Student_016,Rajkot,Python,26.0,59.0,53.0,30000.0,,2026-01-31
+1017,Student_017,Pune,Data Science,20.0,93.0,,20000.0,Completed,2026-02-02
+1018,Student_018,Pune,Data Science,20.0,58.0,91.0,30000.0,Ongoing,2026-02-04
+1019,Student_019,Surat,Web Development,20.0,60.0,66.0,30000.0,Completed,
+1020,Student_020,,AI,21.0,99.0,41.0,35000.0,Ongoing,2026-02-08
+1021,Student_021,Mumbai,Java,25.0,86.0,84.0,15000.0,Completed,2026-02-10
+1022,Student_022,Ahmedabad,Python,23.0,84.0,42.0,,Dropped,2026-02-12
+1023,Student_023,Rajkot,Web Development,25.0,89.0,-5.0,25000.0,Ongoing,2026-02-14
+1024,Student_024,Surat,AI,18.0,94.0,59.0,15000.0,Completed,2026-02-16
+1025,Student_025,Pune,,25.0,70.0,46.0,15000.0,Ongoing,2026-02-18
+1026,Student_026,Mumbai,AI,21.0,67.0,91.0,15000.0,Completed,2026-02-20
+1027,Student_027,Rajkot,AI,18.0,96.0,42.0,35000.0,Completed,2026-02-22
+1028,Student_028,Ahmedabad,Java,25.0,84.0,88.0,30000.0,Completed,2026-02-24
+1029,Student_029,Ahmedabad,AI,21.0,73.0,48.0,35000.0,Completed,2026-02-26
+1030,Student_030,Vadodara,Web Development,23.0,71.0,78.0,30000.0,,2026-02-28
+1031,Student_031,Vadodara,AI,25.0,73.0,,35000.0,Completed,2026-03-02
+1032,Student_032,Surat,Java,21.0,82.0,90.0,35000.0,Ongoing,2026-03-04
+1033,Student_033,,Java,20.0,80.0,48.0,25000.0,Completed,2026-03-06
+1034,Student_034,Rajkot,Web Development,26.0,,38.0,35000.0,Completed,2026-03-08
+1035,Student_035,Pune,Data Science,20.0,80.0,100.0,20000.0,Completed,2026-03-10
+1036,Student_036,Pune,Data Science,26.0,77.0,57.0,25000.0,Completed,2026-03-12
+1037,Student_037,Pune,AI,19.0,63.0,81.0,35000.0,Completed,2026-03-14
+1038,Student_038,Vadodara,Python,19.0,66.0,45.0,15000.0,Ongoing,2026-03-16
+1039,Student_039,Rajkot,AI,99.0,55.0,98.0,20000.0,Completed,2026-03-18
+1040,Student_040,Rajkot,Web Development,23.0,55.0,41.0,20000.0,Completed,2026-03-20
+1041,Student_041,Ahmedabad,Web Development,20.0,88.0,54.0,20000.0,Completed,2026-03-22
+1042,Student_042,Vadodara,Web Development,,86.0,81.0,25000.0,Completed,2026-03-24
+1043,Student_043,Mumbai,Web Development,21.0,79.0,82.0,35000.0,Ongoing,
+1044,Student_044,Vadodara,Web Development,18.0,94.0,52.0,35000.0,Completed,2026-03-28
+1045,Student_045,Mumbai,Java,21.0,99.0,45.0,500000.0,Ongoing,2026-03-30
+1046,Student_046,Ahmedabad,Data Science,18.0,55.0,86.0,15000.0,Dropped,2026-04-01
+1047,Student_047,Surat,Web Development,22.0,70.0,68.0,20000.0,Completed,2026-04-03
+1048,Student_048,Rajkot,Python,21.0,93.0,,15000.0,Dropped,2026-04-05
+1049,Student_049,Ahmedabad,Python,25.0,59.0,71.0,25000.0,Completed,2026-04-07
+1050,Student_050,Rajkot,Python,25.0,76.0,87.0,35000.0,Ongoing,2026-04-09
+1051,Student_051,Pune,Python,24.0,83.0,68.0,20000.0,Completed,2026-04-11
+1052,Student_052,Surat,,20.0,57.0,43.0,15000.0,Ongoing,2026-04-13
+1053,Student_053,Surat,Python,18.0,66.0,34.0,25000.0,Completed,2026-04-15
+1054,Student_054,Ahmedabad,Web Development,18.0,80.0,64.0,25000.0,Completed,2026-04-17
+1055,Student_055,Surat,AI,20.0,70.0,47.0,15000.0,Completed,2026-04-19
+1056,Student_056,Mumbai,Python,23.0,91.0,38.0,,Ongoing,2026-04-21
+1057,Student_057,Surat,Java,24.0,76.0,87.0,15000.0,Ongoing,2026-04-23
+1058,Student_058,Rajkot,Java,23.0,83.0,46.0,20000.0,Ongoing,2026-04-25
+1059,Student_059,Rajkot,Python,23.0,68.0,36.0,15000.0,Completed,2026-04-27
+1060,Student_060,Rajkot,AI,23.0,82.0,75.0,25000.0,Ongoing,2026-04-29
+1061,Student_061,Rajkot,Python,20.0,,42.0,15000.0,Completed,2026-05-01
+1062,Student_062,Mumbai,Java,23.0,84.0,69.0,35000.0,Completed,2026-05-03
+1063,Student_063,Vadodara,Data Science,25.0,100.0,71.0,30000.0,Completed,2026-05-05
+1064,Student_064,Pune,Web Development,19.0,59.0,38.0,15000.0,Ongoing,2026-05-07
+1065,Student_065,Ahmedabad,Java,22.0,66.0,79.0,35000.0,,2026-05-09
+1066,Student_066,Rajkot,Python,18.0,70.0,56.0,35000.0,Ongoing,2026-05-11
+1067,Student_067,ahmedabad,Web Development,18.0,80.0,95.0,25000.0,Ongoing,2026-05-13
+1068,Student_068,Rajkot,Python,22.0,80.0,34.0,35000.0,Completed,2026-05-15
+1069,Student_069,Surat,Python,20.0,75.0,,35000.0,Completed,2026-05-17
+1070,Student_070,Pune,Data Science,21.0,93.0,66.0,35000.0,Completed,2026-05-19
+1071,Student_071,,Web Development,20.0,90.0,67.0,35000.0,Completed,2026-05-21
+1072,Student_072,Pune,Web Development,18.0,87.0,37.0,20000.0,Completed,2026-05-23
+1073,Student_073,Surat,Data Science,18.0,84.0,94.0,20000.0,Completed,2026-05-25
+1074,Student_074,Rajkot,Java,22.0,91.0,46.0,,Ongoing,2026-05-27
+1075,Student_075,Pune,Python,23.0,77.0,100.0,15000.0,Completed,2026-05-29
+1076,Student_076,Mumbai,AI,20.0,64.0,74.0,35000.0,Ongoing,2026-05-31
+1077,Student_077,Surat,Python,26.0,59.0,33.0,15000.0,Ongoing,2026-06-02
+1078,Student_078,Surat,Python,22.0,90.0,65.0,15000.0,Ongoing,2026-06-04
+1079,Student_079,Rajkot,Java,25.0,88.0,99.0,25000.0,Ongoing,2026-06-06
+1080,Student_080,Surat,Python,18.0,85.0,60.0,35000.0,Ongoing,2026-06-08
+1081,Student_081,Surat,Data science,22.0,64.0,48.0,35000.0,Completed,2026-06-10
+1082,Student_082,Pune,Data Science,20.0,73.0,90.0,30000.0,Completed,2026-06-12
+1083,Student_083,Rajkot,Web Development,18.0,86.0,83.0,15000.0,Ongoing,2026-06-14
+1084,Student_084,Pune,AI,,55.0,68.0,15000.0,Ongoing,2026-06-16
+1085,Student_085,Pune,Python,22.0,59.0,48.0,20000.0,Completed,2026-06-18
+1086,Student_086,Rajkot,Python,24.0,99.0,68.0,30000.0,Completed,2026-06-20
+1087,Student_087,Ahmedabad,Java,18.0,58.0,96.0,20000.0,Completed,2026-06-22
+1088,Student_088,Pune,Data Science,20.0,70.0,74.0,20000.0,Dropped,2026-06-24
+1089,Student_089,Mumbai,AI,19.0,78.0,,20000.0,Completed,2026-06-26
+1090,Student_090,Mumbai,Web Development,26.0,70.0,87.0,25000.0,Completed,2026-06-28
+1091,Student_091,Surat,Data Science,23.0,56.0,49.0,25000.0,Completed,2026-06-30
+1092,Student_092,Mumbai,Web Development,20.0,82.0,90.0,20000.0,completed ,2026-07-02
+1093,Student_093,Surat,Java,25.0,86.0,68.0,30000.0,Ongoing,2026-07-04
+1094,Student_094,Ahmedabad,Java,25.0,81.0,30.0,15000.0,Completed,2026-07-06
+1095,Student_095,Rajkot,Python,19.0,74.0,32.0,30000.0,Ongoing,2026-07-08
+1096,Student_096,,AI,23.0,78.0,91.0,35000.0,Completed,2026-07-10
+1097,Student_097,Rajkot,Web Development,24.0,66.0,92.0,25000.0,Ongoing,2026-07-12
+1098,Student_098,Mumbai,Data Science,19.0,89.0,54.0,15000.0,Completed,2026-07-14
+1099,Student_099,Ahmedabad,Java,19.0,87.0,85.0,15000.0,Completed,2026-07-16
+1100,Student_100,Mumbai,Python,18.0,,62.0,35000.0,Ongoing,2026-07-18
+1101,Student_101,Mumbai,Python,25.0,97.0,67.0,35000.0,Dropped,2026-07-20
+1102,Student_102,Ahmedabad,Web Development,18.0,-10.0,35.0,20000.0,Ongoing,2026-07-22
+1103,Student_103,Ahmedabad,Java,26.0,66.0,,25000.0,Ongoing,2026-07-24
+1104,Student_104,Ahmedabad,AI,23.0,57.0,73.0,25000.0,Dropped,2026-07-26
+1105,Student_105,Ahmedabad,Java,24.0,55.0,74.0,30000.0,Completed,2026-07-28
+1106,Student_106,Rajkot,Web Development,24.0,87.0,61.0,20000.0,Dropped,2026-07-30
+1107,Student_107,Vadodara,Web Development,20.0,94.0,74.0,20000.0,Completed,2026-08-01
+1108,Student_108,Vadodara,Java,19.0,64.0,90.0,20000.0,Ongoing,2026-08-03
+1109,Student_109,Ahmedabad,Web Development,26.0,97.0,76.0,20000.0,Ongoing,2026-08-05
+1110,Student_110,Vadodara,Java,,98.0,50.0,25000.0,Ongoing,2026-08-07
+1111,Student_111,Vadodara,Data Science,24.0,83.0,65.0,25000.0,Completed,2026-08-09
+1112,Student_112,Ahmedabad,Java,26.0,67.0,48.0,,Completed,2026-08-11
+1113,Student_113,Vadodara,Java,21.0,66.0,49.0,30000.0,Ongoing,2026-08-13
+1114,Student_114,Mumbai,Web Development,21.0,85.0,86.0,15000.0,Completed,2026-08-15
+1115,Student_115,Surat,Web Development,18.0,100.0,47.0,15000.0,Dropped,2026-08-17
+1116,Student_116,Surat,Python,25.0,56.0,76.0,30000.0,Ongoing,2026-08-19
+1117,Student_117,Ahmedabad,Python,20.0,89.0,78.0,20000.0,Completed,2026-08-21
+1118,Student_118,Rajkot,Data Science,24.0,,43.0,25000.0,Ongoing,2026-08-23
+1119,Student_119,Ahmedabad,Python,19.0,71.0,44.0,15000.0,Completed,2026-08-25
+1119,Student_119,Ahmedabad,Python,19.0,71.0,44.0,15000.0,Completed,2026-08-25

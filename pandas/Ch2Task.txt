@@ -1,0 +1,41 @@
+data set -> student training dataset 
+
+Column	Description
+student_id	Unique student ID
+name	Student name
+city	Student city
+course	Enrolled course
+age	Student age
+attendance_pct	Attendance percentage
+marks	Student examination marks
+fees	Course fee
+status	Completed, Ongoing, or Dropped
+enrollment_date	Student enrollment date
+
+
+Dataset inspection
+1. Load the CSV file into a DataFrame named df.
+2. Display the first 10 records.
+3. Display the last 10 records.
+4. Display 15 randomly selected records using sample().
+5. Find the number of rows and columns using shape.
+6. Display all column names using columns.
+7. Display the data types of all columns using dtypes.
+
+8. Display the values of the marks Series.
+9. Display the index of the marks Series.
+10. Find the datatype of the marks Series.
+11. Find the number of elements in the marks Series.
+12. Find the unique cities from the city column.
+13. Find the number of unique courses available.
+
+14. Set student_id as the DataFrame index.
+15. Display the record of student ID 1005 using loc.
+16. Display the records of student IDs 1005, 1010 and 1020 using loc.
+17. Display the first 5 rows using iloc.
+18. Display rows from index position 10 to 20 using iloc.
+19. Display only the name, course and marks columns using loc.
+20. Display the first 10 rows and the first 5 columns using iloc.
+21. Display all records of students whose ID is between 1050 and 1060 using index selection.
+ 
+ 
