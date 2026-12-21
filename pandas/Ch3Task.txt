@@ -1,0 +1,18 @@
+products = pd.DataFrame({
+    "Product": ["Laptop", "Mobile", "Chair", "Table", "Mouse", "Keyboard", "Sofa"],
+    "Category": ["Electronics", "Electronics", "Furniture", "Furniture", "Electronics", "Electronics", "Furniture"],
+    "Price": [55000, 25000, 5000, 8000, 500, 1500, 35000],
+    "Stock": [10, 25, 15, 8, 50, 30, 5]
+})
+
+
+1.Find products costing more than 10000.
+2.Find products with stock below 10.
+3.Find products from the Electronics category.
+4.Find products with prices between 1000 and 10000.
+5.Find Electronics products costing more than 1000.
+6.Find products that are not Furniture.
+7.Find products whose category is Electronics or Furniture using isin().
+8.Use query() to find products with stock greater than 10.
+9.Display only Product and Price for products costing below 10000.
+10.Use where() to replace prices below 5000 with zero.
