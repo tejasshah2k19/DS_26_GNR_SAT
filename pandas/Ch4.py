@@ -16,7 +16,7 @@ data = {
     "Name": ["Rahul", "Priya", "Amit", "Neha", "Raj", "Kiran", "Meena", "Jay"],
     "Course": ["Python", "Java", "Python", "Java", "PHP", "Python", "PHP", "Java"],
     "Age": [21, 22, 20, 23, 21, 24, 22, 20],
-    "Marks": [85, 90, 65, 95, 72, 55, 88, 40],
+    "Marks": [95, 90, 65, 95, 72, 55, 88, 40],
     "City": ["Ahmedabad", "Surat", "Rajkot", "Ahmedabad", "Surat", "Rajkot", "Ahmedabad", "Vadodara"]
 }
 
@@ -68,18 +68,78 @@ data2 = {
 
  
 
-data2 = {
-    "Name":["Rahul","Sam","Rock","Jack","Amber"],
-    "Marks":[85,None,95,90,None]
-}
+# data2 = {
+#     "Name":["Rahul","Sam","Rock","Jack","Amber"],
+#     "Marks":[85,None,95,90,None]
+# }
 
 
-df2 = pd.DataFrame(data2)
+# df2 = pd.DataFrame(data2)
 
-print(df2.sort_values(by="Marks"))
-print(df2.sort_values(by="Marks",ascending=False))
+# print(df2.sort_values(by="Marks"))
+# print(df2.sort_values(by="Marks",ascending=False))
 
 
-print(df2.sort_values(by="Marks",na_position="first"))
-print(df2.sort_values(by="Marks",ascending=False,na_position="first"))
+# print(df2.sort_values(by="Marks",na_position="first"))
+# print(df2.sort_values(by="Marks",ascending=False,na_position="first"))
+
+
+
+#result --> top 3 students 
+#result --> bottom 3 students 
+# df = pd.DataFrame(data)
+# print(df)
+
+# print("Top 3 students ")
+# print(df.nlargest(3,"Marks"))
+# print("Bottom 3 students ")
+# print(df.nsmallest(3,"Marks"))
+
+
+
+# print("Top 3 students ")
+# print(df.nlargest(3,["Marks","Age"]))
+# print("Bottom 3 students ")
+# print(df.nsmallest(3,["Marks","Age"]))
+
+
+##########################Rank#####################################
+#rank()
+
+#                 4.5 3  1  6  4.5 2  7       
+marks = pd.Series([85,92,95,70,85, 93,60])
+
+#95 1 
+#93 2
+#92 3
+#85 4.5 |  4,5  {4+5/2=>4.5}  
+#70 6
+#60 7
+
+# print(marks.rank())
+print("Average")
+print(marks.rank(ascending=False))
+
+#tie ->rank -> average 
+#min, max, first,dense 
+
+
+ 
+# print(marks.rank())
+# print("Min")
+# print(marks.rank(ascending=False,method="min"))
+
+# print("Max")
+# print(marks.rank(ascending=False,method="max"))
+
+# print("First")
+# print(marks.rank(ascending=False,method="first"))
+
+# print("Dense")
+# print(marks.rank(ascending=False,method="dense"))
+
+
+
+print(marks.rank(ascending=False,pct=True))
+
 
