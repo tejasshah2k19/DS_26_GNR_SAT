@@ -1,0 +1,17 @@
+
+employees = pd.DataFrame({
+    "Name": ["Priya", "Rahul", "Amit", "Neha", "Raj"],
+    "Department": ["HR", "IT", "IT", "Sales", "HR"],
+    "Salary": [35000, 45000, 55000, 25000, 55000],
+    "Age": [28, 25, 30, 23, 32]
+})
+
+
+
+
+1. Sort salary from highest to lowest.
+2. Sort department A–Z, then salary high to low.
+3. Add a descending dense salary rank.
+4. Display Name, Department, Salary, and SalaryRank ordered by rank
+5. Display top 2 highest paid employees 
+
